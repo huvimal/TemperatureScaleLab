@@ -1,0 +1,13 @@
+{
+  "number": 42,
+  "name": "TemperatureScaleLab",
+  "short": "Probability calibration",
+  "summary": "Fit temperature on separate calibration data and compare NLL and bin-based calibration error.",
+  "scope": "Synthetic binary classifier with intentionally amplified logits. Temperature fitted on separate calibration labels; ECE depends on fixed bins.",
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Data Processing",
+    "Software Testing"
+  ]
+}

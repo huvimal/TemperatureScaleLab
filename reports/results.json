@@ -1,0 +1,43 @@
+{
+  "project": "TemperatureScaleLab",
+  "number": 42,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-12-05T16:48:10Z",
+  "duration_seconds": 0.16659116744995117,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "be34302d9b3bdf65a1d18c09747f1d1444d59e18fa71b1760f0ac9e99ef57c0d",
+    "project.json": "4f0a44b324197ce0222603754443540ece149cf9526834fa6010520515bedf14",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "selected_temperature": 2.9294871794871793,
+    "uncalibrated": {
+      "nll": 0.6413114259588543,
+      "ece_10bins": 0.12433809923991351
+    },
+    "temperature_scaled": {
+      "nll": 0.39462855002366837,
+      "ece_10bins": 0.06302120508589604
+    },
+    "checks": [
+      "Positive temperature preserves binary decisions",
+      "Perfect probability has zero NLL"
+    ],
+    "scope": "Synthetic binary classifier with intentionally amplified logits. Temperature fitted on separate calibration labels; ECE depends on fixed bins."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}
